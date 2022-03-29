@@ -25,7 +25,7 @@ compile!
 make x86_defconfig
 make run
 ```
-## How to ues?
+## How to use?
 <p>Same sample this is a vary important question</p>
 <p>After startup you can input <strong>help</strong> command in kshell,then you can see same commands,enjoy yourself!</p>
 
@@ -39,6 +39,8 @@ face this problem. but smart developers figured this out，And buid a qq gurp
 the qq gurp number is :763756024
 Notice:This is only one offcial group (please keep your wallet , prevent being cheated )
 ```
+This is the QR code of our QQ group,You can choose to scan the code to join
+![qq_pic_merged_1648558418991](https://user-images.githubusercontent.com/89088326/160615610-d9589c5e-1eae-4bbd-a9c5-4e2524885f9d.jpg)
 
 ## Lightcore developers
 <p>John-sanpe  (sanpe)</p>
